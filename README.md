@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.5.4 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.5.4/pikapang_guard_v1.5.4.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.5.4/pikapang_guard_v1.5.4.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.5.4)
+**v1.5.5 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.5.5/pikapang_guard_v1.5.5.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.5.5/pikapang_guard_v1.5.5.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.5.5)
 
-修正「有人停留時先發一句話」來人自動問話回報不明錯誤（`UNKNOWN`）而無法送出的問題並強化發話失敗中文提示，同時修復原地自動更新後版本清單未同步導致無法再一鍵「立即更新」的問題。若前版右上改顯示「開啟下載頁」，下載本版 ZIP 到「授權與關於 → 用下載好的 zip 更新／修復…」套用一次即可恢復未來所有版本的一鍵更新。
+改進授權線上續費加時免重開並修正自助解綁狀態顯示，降低啟動與背景執行的無謂網路及介面負擔，修正跨午夜日誌自動切換與視窗關閉資源清理；AI 自動回覆開放填寫含斜線（`/`）的第三方代理模型名稱並強化長待機連線穩定度，同時強化原地自動更新的斷點續傳容錯與安全回滾保護。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 

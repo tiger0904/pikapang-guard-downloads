@@ -2,13 +2,13 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.6.1 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.1/pikapang_guard_v1.6.1.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.1/pikapang_guard_v1.6.1.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.6.1)
+**v1.6.2 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.2/pikapang_guard_v1.6.2.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.2/pikapang_guard_v1.6.2.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.6.2)
 
-同步修正自動更新回滾保護、Windows 自動校時授權防誤判、AI 自動回覆與防測謊邊界穩定性，以及關閉視窗與背景連線資源釋放，長時間背景守護更穩健。
+與楓星懶人包 `v3.1.2` 同步更新：新增小地圖紅點四態意圖分類與遠端靜止觀察高風險警示、自動回覆多角色名永久記憶（與懶人包共用），並強化火眼點數不足提示、自動回覆自家發言防護與長時背景守護穩定度。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 
 - 遊戲畫面需為 1280×720。
-- 不能與楓星懶人包同時開啟（懶人包已內建同樣的功能，且共用同一份授權串、金鑰與人設設定）。
+- 不能與楓星懶人包同時開啟（懶人包已內建同樣的功能，且共用同一份授權串、金鑰、角色名單與人設設定）。
 
 作者：皮卡胖｜DC：pikapang.

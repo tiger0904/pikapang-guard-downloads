@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.6.2 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.2/pikapang_guard_v1.6.2.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.2/pikapang_guard_v1.6.2.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.6.2)
+**v1.6.3 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.3/pikapang_guard_v1.6.3.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.3/pikapang_guard_v1.6.3.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.6.3)
 
-與楓星懶人包 `v3.1.2` 同步更新：新增小地圖紅點四態意圖分類與遠端靜止觀察高風險警示、自動回覆多角色名永久記憶（與懶人包共用），並強化火眼點數不足提示、自動回覆自家發言防護與長時背景守護穩定度。
+與楓星懶人包 `v3.1.4` 同步更新：強化小地圖紅點「先走入再原地盯梢」遠端觀察辨識、雙守護並行鎖外通知與暫停狀態自動歸還防誤鎖、防毒短暫鎖檔自動重試、授權自助解綁誠實錯誤提示與更新器斷電復原保護，並進一步精簡非測謊必要元件提升穩定度。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 

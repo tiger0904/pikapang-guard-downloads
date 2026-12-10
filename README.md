@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.6.7 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.7/pikapang_guard_v1.6.7.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.7/pikapang_guard_v1.6.7.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.6.7)
+**v1.6.8 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.8/pikapang_guard_v1.6.8.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.8/pikapang_guard_v1.6.8.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.6.8)
 
-與楓星懶人包 `v3.1.8` 同步推出，重點根治「框選時看得到遊戲畫面，但按開始卻顯示『綁定失敗：插件出錯』」：修正管理員啟動與唯讀／更新後工作目錄漂移造成的載入失敗、新增多組背景畫面綁定模式自動備援、啟動／測試發話前自動還原最小化遊戲視窗，並補齊 `logs\診斷-日期.log` 去敏錯誤代號。同時完整承接前版 Windows 100%～200% 多縮放／文字比例適配、多種 16:9 解析度支援與防測謊動態視覺定位。
+與楓星懶人包 `v3.1.9` 同步推出，重點修復自動更新程式提早結束（代碼 1）、改善原生 `1280×720` 解析度對齊與常見 16:9 縮放清晰度、大幅降低背景掃描負擔並補齊初始化逾時階段診斷碼。若由 `v1.6.6`／`v1.6.7` 升級，請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次（之後即可恢復一鍵線上更新）。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 

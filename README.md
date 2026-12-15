@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.6.11 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.11/pikapang_guard_v1.6.11.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.11/pikapang_guard_v1.6.11.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.6.11)
+**v1.6.12 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.12/pikapang_guard_v1.6.12.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.12/pikapang_guard_v1.6.12.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.6.12)
 
-與楓星懶人包 `v3.3.6` 同步推出，新增 **自動回覆 × Discord Bot 手機提醒與打字直回遊戲**：免自架伺服器即可把遊戲內的玩家／GM 問話（附聊天室截圖）與來人紅點即時推送至手機 Discord，並支援在手機直接打字回覆進遊戲（內建「同步通知／先等手機回覆，超時交給 AI／純手機接管」三種模式、本機加密儲存 Token、User ID 白名單與測謊優先讓道）；同步強化自動更新異常復原與診斷包隱私遮罩。已安裝 `v1.6.8`～`v1.6.10` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
+與楓星懶人包 `v3.3.7` 同步推出，強化 **防測謊火眼線路逾時 10 分鐘智慧退避**（單一節點卡頓時優先切換健康備用線路並拆分截圖／辨識耗時紀錄，避免重複扣點），同時修正 **自動回覆聊天室捲軸微幅邊界誤拉** 並加入 **診斷截圖跨重啟自動輪替清理**，並完整延續 Discord 手機提醒與打字直回遊戲功能。已安裝 `v1.6.8`～`v1.6.11` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 

@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.6.14 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.14/pikapang_guard_v1.6.14.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.14/pikapang_guard_v1.6.14.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.6.14)
+**v1.6.15 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.15/pikapang_guard_v1.6.15.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.15/pikapang_guard_v1.6.15.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.6.15)
 
-與楓星懶人包 `v3.3.10` 同步推出，重點修復 **自動回覆頻繁誤判「玩家訊息已更新」跳過**（加入繁簡字形等價比對與名牌視覺覆核、送出前紅點短暫重疊與背景特效遮擋自動短重試並於日誌顯示具體跳過原因），以及 **測謊火眼答題超時與確認鈕動態定位切偏**（送圖逾時秒數向上取整對齊完整可用預算、單次輪詢加獨立逾時防跨境掉包卡死、純答題超時未扣點免重抓直接複用已組圖快重送，並修補確認鈕中央白字斷裂導致圖塊切小或點擊偏移）。已安裝 `v1.6.8`～`v1.6.13` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
+與楓星懶人包 `v3.3.11` 同步推出，專門根治實機偶發 **測謊答案已正確填入輸入框卻未成功送出直至逾時** 的問題（改採單次連貫按住式背景點擊防前景實體滑鼠干擾與漏點、首點僅讓輸入框失焦時立即補點確認鈕、改按 Enter 補送前自動點回輸入框恢復焦點並附快速點擊兜底，全程嚴守停止與期限保護），同時完整保留 `v1.6.14` 的自動回覆目標穩定化與火眼超時修復。已安裝 `v1.6.8`～`v1.6.14` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 

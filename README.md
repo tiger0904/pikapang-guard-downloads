@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.6.19 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.19/pikapang_guard_v1.6.19.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.19/pikapang_guard_v1.6.19.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.6.19)
+**v1.6.20 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.20/pikapang_guard_v1.6.20.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.6.20/pikapang_guard_v1.6.20.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.6.20)
 
-與楓星懶人包 `v3.3.15` 同步推出，針對**測謊自動作答與手動接手流程**深度總檢修：徹底修復**測謊放棄或疑遭傳送時未解除滑鼠鎖定導致無法手動點擊作答**、**背景黃綠色物件劫持「確認」鈕**、**輸入框誤夾卡片底框線**、**「圖片無法判讀（未扣點）」誤棄第 2 輪重試**、**採集失敗重設 30 秒倒數**、**輪播清晰度評分失準與偶發失圖中斷**、**1080p／2K／4K 輸入框降採樣洗淡與 4K 測謊定位**、**執行中測謊響鈴開關未即時生效**及**一鍵診斷包去敏測謊事件摘要**，並完整保留 `v1.6.18` 的 Discord 告警推播與 `!狀態`／`!截圖`、測謊優先按 Enter 送出、高塔自動找小地圖與自動回覆防護。已安裝 `v1.6.8`～`v1.6.18` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
+與楓星懶人包 `v3.3.16` 同步推出，新增**火眼主通道＋免帳密雲端備援雙通道測謊防逾時**（火眼逾時立即以同圖免重抓切換備援搶答、每小時 5 次免費備援配額免設第二組帳密），同時徹底根治**背景滑鼠點擊甩動／飄移與待機拉扯實體游標**、強化**測謊 Enter 長按與「確認」鈕即時重定位補償點擊**、升級**火眼無損 PNG 壓縮與逾時自動提速**，並強化**長時間掛守授權穩定度、原地自動更新安全還原與診斷包隱私防洩漏**；同時完整保留 `v1.6.19` 的放棄／過圖立即解鎖滑鼠、白卡防劫持確認鈕、高解析度清晰量測、Discord 告警與 `!狀態`／`!截圖` 等全部功能。已安裝 `v1.6.8`～`v1.6.19` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 

@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.7.4 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.7.4/pikapang_guard_v1.7.4.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.7.4/pikapang_guard_v1.7.4.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.7.4)
+**v1.7.3 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.7.3/pikapang_guard_v1.7.3.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.7.3/pikapang_guard_v1.7.3.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.7.3)
 
-與楓星懶人包 `v3.5.1` 同步推出：升級**測謊自動作答免設定開箱即用（免填授權串即可啟動測謊與本機測圖，實機 30 題壓測零逾時、兩輪內通關成功率達 100%）**，並徹底修正 `v1.7.3` **聊天捲軸誤點下方設定齒輪鍵與自動回覆靜音不回覆**、對話框下緣白欄滲入阻斷回覆、自動翻譯提示誤判與環境健檢測謊狀態誤報；同時完整保留 `v1.7.3` 以下全部既有功能。已安裝 `v1.6.8`～`v1.7.3` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
+與楓星懶人包 `v3.5.0` 同步推出：重點修復**測謊助手傳送保護暫停後永久卡死自動回覆**（完成提醒、Discord 送圖與歸還滑鼠後自動解除鎖定恢復監控）、**測謊重複輸入變成 6 個字母**、**火眼回傳字數異常未切免帳密備援**、**測謊框已關閉仍補按鍵**以及**部分電腦自動回覆漏觸發**與測試發話防插字，並同步補齊測謊雙通道進階設定（火眼優先通道／重試提高優先級／啟用免帳密備援）；同時完整保留 `v1.7.2` 以下全部既有功能。已安裝 `v1.6.8`～`v1.7.2` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 

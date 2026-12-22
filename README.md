@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.7.6 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.7.6/pikapang_guard_v1.7.6.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.7.6/pikapang_guard_v1.7.6.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.7.6)
+**v1.7.7 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.7.7/pikapang_guard_v1.7.7.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.7.7/pikapang_guard_v1.7.7.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.7.7)
 
-與楓星懶人包 `v3.5.3` 同步推出：AI 自動回覆新增「**自訂中轉站**」選項並於內建節點自動篩選開放模型與相容舊版模型設定；新增「**匯出診斷包…**」一鍵去敏排錯入口；修正**測謊輪播特定角標偶發誤讀**並強化輸入框單幀防呆與白話日誌；同時升級**亞太免翻牆高速更新節點**、**大陸 IPv4 優先並發連線與系統代理加密備援**，以及啟動期關鍵元件完整性、防降級及防異常跨機共享等多層系統安全防護。已安裝 `v1.6.8`～`v1.7.5` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
+與楓星懶人包 `v3.5.4` 同步推出：AI 自動回覆「**自訂中轉站**」開放連接**本機 API**（如 `http://127.0.0.1:8317/v1`，自動繞過系統代理並支援免填或短金鑰），內建「台港澳」「大陸」節點同步擴充至 **41 款** 常用開放模型；同時深化啟動期關鍵元件驗證、自動更新版本防降級與安全權限鎖定、自訂中轉來源隔離、聊天防洗頻與診斷包去敏遮罩。已安裝 `v1.6.8`～`v1.7.6` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 

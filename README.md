@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.7.8 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.7.8/pikapang_guard_v1.7.8.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.7.8/pikapang_guard_v1.7.8.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.7.8)
+**v1.7.9 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.7.9/pikapang_guard_v1.7.9.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.7.9/pikapang_guard_v1.7.9.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.7.9)
 
-與楓星懶人包 `v3.5.5` 同步推出，搭配新版雲端中轉服務：AI 自動回覆內建「台港澳」「大陸」節點**全面開放上游對話模型且不限人設字數上限**，自動相容新推理模型並強化本機自訂中轉金鑰安全與快速切區同步防呆；強化**測謊背景輸入失焦救援（不搶前景）與已辨識答案免重解直接補輸**；優化測謊超時預算與代理備援穩定度，並深化正式版啟動完整性與防系統同名檔案劫持檢查。已安裝 `v1.6.8`～`v1.7.7` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
+本版為緊急熱修版，與楓星懶人包 `v3.5.6` 同步推出，立即修復 `v1.7.8` 更新後背景程序自校驗路徑判讀失準導致「插件出錯」與背景截圖無法啟動的問題，並同步修正改名啟動與短路徑環境下的完整性校驗與白名單相容性；完整保留 `v1.7.8` 的全部功能（AI 雲端模型與人設字數全面開放、測謊背景輸入失焦救援與快取答案補輸）。已安裝 `v1.6.8`～`v1.7.8` 可直接使用「立即更新」一鍵升級恢復正常；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 

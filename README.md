@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.8.1 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.1/pikapang_guard_v1.8.1.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.1/pikapang_guard_v1.8.1.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.8.1)
+**v1.8.2 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.2/pikapang_guard_v1.8.2.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.2/pikapang_guard_v1.8.2.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.8.2)
 
-本版與楓星懶人包 `v3.6.1` 同步推出，重點修正**啟動探測逾時或關閉備援時誤報「沒有授權串／授權異常」**與**背景輸入晚到殘字疊打逾時**，並加入**同題重抓保留清晰角標加速**、**擴大辨識餘量與系統代理備援**（搭配雲端最新智慧路由與頻控退避）及 AI 自動回覆穩定度優化。已安裝 `v1.6.8`～`v1.8.0` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
+本版與楓星懶人包 `v3.6.2` 同步推出，全面根治部分電腦**測謊辨識正確卻卡在輸入框無法聚焦／送出**的四大問題：備援點擊先同步游標＋確認鈕雙通道、中文輸入法吞鍵自動補敲第 2 下 `Enter`、背景全敗時啟用可控短暫前臺點擊救援並自動還原原本視窗與游標，以及未確認送出時誠實提示不誤報辨識失敗。已安裝 `v1.6.8`～`v1.8.1` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 

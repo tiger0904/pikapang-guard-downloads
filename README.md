@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.8.0 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.0/pikapang_guard_v1.8.0.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.0/pikapang_guard_v1.8.0.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.8.0)
+**v1.8.1 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.1/pikapang_guard_v1.8.1.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.1/pikapang_guard_v1.8.1.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.8.1)
 
-本版與楓星懶人包 `v3.6.0` 同步推出，重點強化**背景連線啟動容錯與多線路自動備援**（將背景連線啟動寬限放寬至 60 秒、維持預設線路優先並於異常或逾時時自動切換多組官方備援節點、加入漸進式冷卻退避與單次自動切線補試，大幅改善跨境與尖峰時段偶發連線逾時問題）。已安裝 `v1.6.8`～`v1.7.12` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
+本版與楓星懶人包 `v3.6.1` 同步推出，重點修正**啟動探測逾時或關閉備援時誤報「沒有授權串／授權異常」**與**背景輸入晚到殘字疊打逾時**，並加入**同題重抓保留清晰角標加速**、**擴大辨識餘量與系統代理備援**（搭配雲端最新智慧路由與頻控退避）及 AI 自動回覆穩定度優化。已安裝 `v1.6.8`～`v1.8.0` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 

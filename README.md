@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.8.2 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.2/pikapang_guard_v1.8.2.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.2/pikapang_guard_v1.8.2.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.8.2)
+**v1.8.3 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.3/pikapang_guard_v1.8.3.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.3/pikapang_guard_v1.8.3.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.8.3)
 
-本版與楓星懶人包 `v3.6.2` 同步推出，全面根治部分電腦**測謊辨識正確卻卡在輸入框無法聚焦／送出**的四大問題：備援點擊先同步游標＋確認鈕雙通道、中文輸入法吞鍵自動補敲第 2 下 `Enter`、背景全敗時啟用可控短暫前臺點擊救援並自動還原原本視窗與游標，以及未確認送出時誠實提示不誤報辨識失敗。已安裝 `v1.6.8`～`v1.8.1` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
+本版與楓星懶人包 `v3.6.7` 同步推出，新增一鍵 **「自動找聊天框」** 與忘記框選時背景自動定位、加入四重防遮擋檢查根治開背包／裝備／浮窗擋住聊天室時誤點捲軸、徹底修復亮背景地圖（如烏魯 2）測謊已通關卻假報送出失敗或誤點背景綠葉的問題，並一次補齊自動回覆 5 項實機漏回根因（窄框 2 字短回覆、亮底灰冒號切分、來人「怎麼了」不自靜音、長名牌防抖、前言包覆 JSON 救回）與自訂中轉強制串流自動相容。已安裝 `v1.6.8`～`v1.8.2` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 

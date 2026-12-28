@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.8.4 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.4/pikapang_guard_v1.8.4.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.4/pikapang_guard_v1.8.4.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.8.4)
+**v1.8.5 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.5/pikapang_guard_v1.8.5.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.5/pikapang_guard_v1.8.5.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.8.5)
 
-本版與楓星懶人包 `v3.6.8` 同步推出，在 **「授權與關於」** 新增程式內 **「投票與建議…」**（一卡一票參與官方開發投票、許願提案與 +1 附議）及 **「一鍵雲端報修…」**（透明預覽去敏清單、手動勾選同意後換取 6 碼報修單號、14 天自動銷毀），同步於提醒設定視窗新增 **3 格事故連環圖** 與免建 Discord Bot 之 **Bark／企業微信／Telegram 輕量手機鎖屏推播**，並升級 **稀疏增量自動更新**（大幅縮短日後線上升級下載時間並自動修復遭防毒誤刪之本機檔）。已安裝 `v1.6.8`～`v1.8.3` 可直接使用「立即更新」一鍵升級；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
+本版與楓星懶人包 `v3.6.9` 同步推出，重點強化 **測謊送圖前網路瞬斷自動退避救回**（遇大陸晚高峰抖動或加速器切線時自動 1.5s→2.5s→3.5s 免費補試救回，嚴保 0 重複扣點不破付費上限）與 **失效系統代理單次快切直連**，並加強輕量推播防跨站轉址與一鍵雲端報修脫敏保護；完整保留程式內 **「投票與建議…」**、**「一鍵雲端報修…（6 碼）」**、**3 格事故連環圖 ＋ Bark／企業微信／Telegram 輕量手機鎖屏推播** 與 **稀疏增量自動更新**。已安裝 `v1.6.8`～`v1.8.4` 可直接使用「立即更新」一鍵升級（`v1.8.4` 以上自動走高速增量）；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 

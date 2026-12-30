@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.8.9 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.9/pikapang_guard_v1.8.9.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.9/pikapang_guard_v1.8.9.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.8.9)
+**v1.8.10 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.10/pikapang_guard_v1.8.10.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.8.10/pikapang_guard_v1.8.10.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.8.10)
 
-本版與楓星懶人包 `v3.7.1` 及雲端服務同步升級，重點修復 **一鍵雲端報修（6 碼報修單）卡在加密上傳畫面** 的問題並強化背景送出例外保護；升級 **三平台測謊決策優先序（無多數共識優先信賴實測最穩主力通道）與首輪分歧失敗免重抓零成本秒救**、背景截圖斷線自動重掛告警與跨境就近連線抗卡死；同步汰換已下架 AI 模型並將預設模型升級為 **`qwen3.7-plus`**、實戰等待逾時放寬至 18 秒且支援舊配置自動切換現役模型。完整保留進入主介面重要公告彈窗、來人紅點停留秒數再推播、過路紅點降噪、**3 格事故連環圖** 與 **稀疏增量自動更新**。已安裝 `v1.6.8`～`v1.8.8` 可直接使用「立即更新」一鍵升級（`v1.8.4` 以上自動走高速增量）；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
+本版與楓星懶人包 `v3.7.2` 及雲端服務同步升級，新增 **報修與建議「專屬處理進度彈窗」與已讀同步**（開發者回覆修復結果或設定建議時只針對該卡密彈出專屬進度通知，與全體公告分開呈現）；修復 **測謊輸入框邊線誤判殘留字元無法清空** 的實機問題；並內建 **新一代本地測謊辨識引擎**（目前依雲端設定維持背景靜默驗證預熱，完全不干預既有多平台共識作答與穩定度）。完整保留三平台決策優先序與首輪分歧免重抓秒救、進入主介面重要公告彈窗、來人紅點停留秒數再推播、**3 格事故連環圖** 與 **稀疏增量自動更新**。已安裝 `v1.6.8`～`v1.8.9` 可直接使用「立即更新」一鍵升級（`v1.8.4` 以上自動走高速增量）；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 

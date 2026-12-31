@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.9.1 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.9.1/pikapang_guard_v1.9.1.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.9.1/pikapang_guard_v1.9.1.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.9.1)
+**v1.9.2 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.9.2/pikapang_guard_v1.9.2.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.9.2/pikapang_guard_v1.9.2.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.9.2)
 
-本版與楓星懶人包 `v3.7.4` 及雲端新一代本地測謊模型 `v1.0.2` 同步推出，重點修復 **非 16:9 較矮遊戲視窗（例如 `1280×700`）背景測謊輸入框位置偏移導致清框失敗** 的實機問題，並搭配雲端新版模型持續於背景靜默預熱驗證（全程不干預既有多平台共識作答與穩定度）。完整保留最新高速啟動備援連線節點、報修／建議專屬處理進度彈窗、三平台決策優先序與首輪分歧免重抓秒救、輸入框清框保護、來人紅點停留秒數再推播、**3 格事故連環圖** 與 **稀疏增量自動更新**。已安裝 `v1.6.8`～`v1.9.0` 可直接使用「立即更新」一鍵升級（`v1.8.4` 以上自動走高速增量）；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
+本版與楓星懶人包 `v3.7.6` 及雲端新一代本地測謊模型 `v1.0.3` 同步推出，重點新增 **「擬人防秒答節奏（自然隨機 9～13.5 秒逐字送出）＋ 剩餘時間 3 試多點聚焦與 4 次原答案切送出模式補償」**、**「重開才強制更新（絕不中斷掛機守護）」保護機制**、強化 **測謊截圖防白手套游標／防橘色載入轉圈自動重抓**，並讓日誌清楚區分本地模型與雲端平台辨識來源（雲端同步上架 `v1.0.3` 自動靜默同步）。完整保留非 16:9 較矮視窗（`1280×700`）輸入框對齊、最新高速啟動備援連線節點、報修／建議專屬處理進度彈窗、三平台決策優先序與首輪分歧免重抓秒救、輸入框清框保護、來人紅點停留秒數再推播、**3 格事故連環圖** 與 **稀疏增量自動更新**。已安裝 `v1.6.8`～`v1.9.1` 可直接使用「立即更新」一鍵升級（`v1.8.4` 以上自動走高速增量）；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 

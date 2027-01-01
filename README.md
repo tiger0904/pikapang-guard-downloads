@@ -2,9 +2,9 @@
 
 只有**測謊自動作答**和**自動回覆**、不含掛機腳本的獨立小工具。
 
-**v1.9.3 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.9.3/pikapang_guard_v1.9.3.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.9.3/pikapang_guard_v1.9.3.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.9.3)
+**v1.9.4 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.9.4/pikapang_guard_v1.9.4.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-guard-downloads/releases/download/V1.9.4/pikapang_guard_v1.9.4.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-guard-downloads/releases/tag/V1.9.4)
 
-本版與楓星懶人包 `v3.7.7` 同步推出，重點 **根治自動回覆在單人掛機遇路人未發言時誤觸亂回**（空圖自動維護非 GM 對話已讀基準、不漏判 GM、過濾組隊／密語／世界／廣播／系統與經驗提示及字尾假冒號誤判、強化 AI 讀圖靜默防護與日誌說明），並於 **一鍵雲端報修（6 碼單號）新增問題分類下拉選單與必填報修原因欄**（至少 4 字，自動遮罩誤貼卡密與路徑）。完整延續 `v1.9.2` 之 **擬人防秒答節奏（自然隨機 9～13.5 秒逐字送出）＋ 剩餘時間 3 試多點聚焦與 4 次原答案切送出模式補償**、重開才強制更新保護、防白手套游標／橘色載入轉圈截圖、雲端本地測謊模型 `v1.0.3` 自動靜默同步、來人紅點停留秒數再推播、**3 格事故連環圖** 與 **稀疏增量自動更新**。已安裝 `v1.6.8`～`v1.9.2` 可直接使用「立即更新」一鍵升級（`v1.8.4` 以上自動走高速增量）；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
+本版與楓星懶人包 `v3.7.8` 同步推出，重點將 **測謊擬人防秒答輸入送出節奏加快至實機平均約 10 秒左右完成**（兼顧自然不秒答與充裕的剩餘時間 3 試多點聚焦／4 次送出模式補償，並強化重試失敗自動切換雲端雙重驗證保護），同時 **修正自動回覆在真人詢問包含「測謊機測試」「強化失敗」等遊戲字詞時被誤判略過、確保 GM 發話不受一般路人冷卻時間限制**，並於 **一鍵雲端報修（6 碼單號）自動一併遮罩自家角色名與 Discord 資訊及強化節點忙碌備援連線**。完整延續重開才強制更新保護、防白手套游標／橘色載入轉圈截圖、雲端本地測謊模型自動靜默同步、來人紅點停留秒數再推播、**3 格事故連環圖** 與 **稀疏增量自動更新**。已安裝 `v1.6.8`～`v1.9.3` 可直接使用「立即更新」一鍵升級（`v1.8.4` 以上自動走高速增量）；更早版本請下載本版 ZIP 至「授權與關於 → 用下載好的 zip 更新／修復…」套用一次。
 
 請點上方「下載 ZIP」或到右邊的 **[Releases](https://github.com/tiger0904/pikapang-guard-downloads/releases/latest)** 下載最新版 zip，解壓後在 `pikapang_guard.exe` 上按右鍵 →「以系統管理員身分執行」。
 
